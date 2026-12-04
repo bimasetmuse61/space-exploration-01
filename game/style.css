@@ -1,0 +1,25 @@
+/* Astra Cartographer — page chrome only. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04060f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: monospace, ui-monospace, monospace;
+}
+main { text-align: center; }
+canvas {
+  display: block;
+  max-width: 96vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border: 1px solid #1d2b4d;
+  background: #04060f;
+}
+.foot {
+  color: #9fb4d8;
+  font-size: 12px;
+  margin: 10px 0 0;
+}
